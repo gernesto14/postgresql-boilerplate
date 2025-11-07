@@ -1,0 +1,21 @@
+# Ignore database data (persistent volume)
+data/
+
+# Environment variables
+.env
+# exclude .env.example
+!.env.example
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Editor and IDE settings
+.vscode/
+.idea/
+*.swp
+
+# Docker artifacts
+*.log
+*.pid
+*.seed
